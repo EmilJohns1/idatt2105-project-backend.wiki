@@ -20,4 +20,4 @@ Setting up your own SMTP mail server is straightforward. In this guide, we will 
    - **SMTP_HOST**: The address for the SMTP server.
    - **SMTP_PASSWORD**: The master password.
 
-Now, let's move on to setting up your [Amazon S3 bucket](link_to_your_next_wiki_page).
+Now, let's move on to setting up your [Amazon S3 bucket](https://github.com/1Cezzo/idatt2105-project-backend/wiki/Amazon-S3-bucket-setup).
