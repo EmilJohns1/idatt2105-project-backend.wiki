@@ -29,7 +29,7 @@ Data models represent the underlying structure of our application's data. They d
 The repository serves as a data access layer, facilitating interactions between the service layer and persistent storage. It encapsulates data retrieval and storage operations.
 
 ### 9. Authorization Server:
-Prior to executing requests, the frontend must authenticate itself through the authorization server. This server validates credentials and grants appropriate permissions for secure communication.
+Prior to executing requests, the frontend must authenticate itself through the authorization server. This is an OAuth2 authorization server, which authenticates request using the Authorization Code flow from the OAuth2 protocol. This means that the resource owner is directed to the authorization server for authentication, which allows them to be authenticated without exposing their credentials to the frontend client. 
 
 In summary:
 
