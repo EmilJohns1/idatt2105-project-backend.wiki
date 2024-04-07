@@ -65,6 +65,7 @@ Here you will input the following bucket policy:
 		}
 	]
 }
+```
 
 For the AWS area, you can go to your IAM account and look here:
 
@@ -77,9 +78,10 @@ Copy this link in the "AWS" field, so it looks something like this:
 Now press save changes and you are done! You have successfully created an S3 bucket and an IAM account with access to the S3 bucket!
 
 Now for your environment variables:
-ENDPOINT_URL: <https://YOUR_REGION_HERE.amazonaws.com/> (example: <https://s3.eu-north-1.amazonaws.com/>)
-BUCKET_NAME: The bucket name for your S3 bucket
-ACCESS_KEY: The access key you created in your IAM account.
-SECRET_KEY: The secret key you created in your IAM account.
 
-Congratulations! You have now set up an Amazon S3 bucket and you can now use it securely through your backend via the IAM account.
+* **ENDPOINT_URL**: https://{YOUR_REGION_HERE}.amazonaws.com/ (example: https://s3.eu-north-1.amazonaws.com/)
+* **BUCKET_NAME**: The bucket name for your S3 bucket
+* **ACCESS_KEY**: The access key you created in your IAM account.
+* **SECRET_KEY**: The secret key you created in your IAM account.
+
+**Congratulations! You have now set up an Amazon S3 bucket and you can now use it securely through your backend via the IAM account.**
