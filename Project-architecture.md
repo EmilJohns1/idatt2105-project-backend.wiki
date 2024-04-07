@@ -8,10 +8,10 @@ Our project architecture sketch delineates the structure and data flow of our we
 The frontend constitutes the user interface, where users engage with our application. It encompasses the visual elements, such as web pages or mobile app screens.
 
 ### 2. Backend:
-On the server side, we have the backend, which serves as the foundation supporting frontend operations. It's inaccessible to end-users but is crucial for processing frontend requests.
+On the server side, we have the backend, which serves as the foundation supporting frontend operations. It's inaccessible to end-users but is crucial for processing frontend requests. The backend is fully contained within a single Spring Boot application, but is logically divided between a Resource Server and an Authorization server, as the project uses the Oauth2 protocol for authentication and authorization.
 
 ### 3. Resource Server:
-This component houses our application's data and resources. It may comprise a database server or another storage service pivotal for data persistence.
+The Resource Server contains the modules responsible for creating, persisting and manipulating data on behalf of the resource owner. 
 
 ### 4. Controller:
 Incoming requests from the frontend are directed to the controller, which acts as an intermediary. It parses requests and dispatches them to appropriate backend services.
